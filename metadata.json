@@ -1,0 +1,6 @@
+{
+  "name": "آزمون‌ساز شبه کنکور ارشد علوم شناختی (کد ۱۲۱۹)",
+  "description": "سامانهٔ آزمون‌سازی آنلاین، تصحیح با نمرهٔ منفی، کارنامهٔ تحلیلی و مدیریت بانک سؤال کنکور کارشناسی ارشد علوم شناختی (کد ۱۲۱۹).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
